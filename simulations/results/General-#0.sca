@@ -1,0 +1,197 @@
+version 3
+run General-0-20251025-19:14:04-53076
+attr configname General
+attr datetime 20251025-19:14:04
+attr datetimef 20251025-191404
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network dnsproject.simulations.DNSNet
+attr processid 53076
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network dnsproject.simulations.DNSNet
+config sim-time-limit 20s
+config *.resolver.in.gateSize 4
+config *.resolver.out.gateSize 4
+config *.resolver.fromAuth.gateSize 2
+config *.resolver.toAuth.gateSize 2
+config *.resolver.floodThreshold 3
+config *.resolver.floodWindow 0.02s
+config *.resolver.busyDuration 0.2s
+config *.resolver.preAuthDelay 0.0001s
+config *.client[0].clientPort 1024
+config *.client[0].queryInterval 2s
+config *.client[0].domain "\"example.com\""
+config *.client[1].clientPort 1025
+config *.client[1].queryInterval 3s
+config *.client[1].domain "\"test.com\""
+config **.PlainChannel.datarate 1Mbps
+config **.PlainChannel.delay 1ms
+config *.attacker.numForgeriesPerQuery 10
+config *.attacker.forgeryDelay 0.0
+config *.attacker.maxAttempts 10
+config *.attacker.enableDoS true
+config *.attacker.dosDuration 0.15
+
+par DNSNet.client[0].out.channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.client[0].out.channel disabled false
+attr mutable ""
+par DNSNet.client[0].out.channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.client[0].out.channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.client[0].out.channel ber 0
+attr mutable ""
+par DNSNet.client[0].out.channel per 0
+attr mutable ""
+par DNSNet.client[1].out.channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.client[1].out.channel disabled false
+attr mutable ""
+par DNSNet.client[1].out.channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.client[1].out.channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.client[1].out.channel ber 0
+attr mutable ""
+par DNSNet.client[1].out.channel per 0
+attr mutable ""
+par DNSNet.resolver.out[0].channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.resolver.out[0].channel disabled false
+attr mutable ""
+par DNSNet.resolver.out[0].channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.resolver.out[0].channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.resolver.out[0].channel ber 0
+attr mutable ""
+par DNSNet.resolver.out[0].channel per 0
+attr mutable ""
+par DNSNet.resolver.out[1].channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.resolver.out[1].channel disabled false
+attr mutable ""
+par DNSNet.resolver.out[1].channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.resolver.out[1].channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.resolver.out[1].channel ber 0
+attr mutable ""
+par DNSNet.resolver.out[1].channel per 0
+attr mutable ""
+par DNSNet.resolver.toAuth[0].channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.resolver.toAuth[0].channel disabled false
+attr mutable ""
+par DNSNet.resolver.toAuth[0].channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.resolver.toAuth[0].channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.resolver.toAuth[0].channel ber 0
+attr mutable ""
+par DNSNet.resolver.toAuth[0].channel per 0
+attr mutable ""
+par DNSNet.resolver.toAuth[1].channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.resolver.toAuth[1].channel disabled false
+attr mutable ""
+par DNSNet.resolver.toAuth[1].channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.resolver.toAuth[1].channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.resolver.toAuth[1].channel ber 0
+attr mutable ""
+par DNSNet.resolver.toAuth[1].channel per 0
+attr mutable ""
+par DNSNet.resolver.toAttacker.channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.resolver.toAttacker.channel disabled false
+attr mutable ""
+par DNSNet.resolver.toAttacker.channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.resolver.toAttacker.channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.resolver.toAttacker.channel ber 0
+attr mutable ""
+par DNSNet.resolver.toAttacker.channel per 0
+attr mutable ""
+par DNSNet.authServer[0].out.channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.authServer[0].out.channel disabled false
+attr mutable ""
+par DNSNet.authServer[0].out.channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.authServer[0].out.channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.authServer[0].out.channel ber 0
+attr mutable ""
+par DNSNet.authServer[0].out.channel per 0
+attr mutable ""
+par DNSNet.authServer[1].out.channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.authServer[1].out.channel disabled false
+attr mutable ""
+par DNSNet.authServer[1].out.channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.authServer[1].out.channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.authServer[1].out.channel ber 0
+attr mutable ""
+par DNSNet.authServer[1].out.channel per 0
+attr mutable ""
+par DNSNet.attacker.out.channel typename "\"dnsproject.simulations.DNSNet.PlainChannel\""
+par DNSNet.attacker.out.channel disabled false
+attr mutable ""
+par DNSNet.attacker.out.channel delay 0.001s
+attr mutable ""
+attr unit s
+par DNSNet.attacker.out.channel datarate 1e+07bps
+attr mutable ""
+attr unit bps
+par DNSNet.attacker.out.channel ber 0
+attr mutable ""
+par DNSNet.attacker.out.channel per 0
+attr mutable ""
+par DNSNet.resolver typename "\"dnsproject.Resolver\""
+par DNSNet.client[0] typename "\"dnsproject.Client\""
+par DNSNet.client[0] clientPort 1024
+par DNSNet.client[0] queryInterval 2s
+attr unit s
+par DNSNet.client[0] domain "\"example.com\""
+par DNSNet.client[1] typename "\"dnsproject.Client\""
+par DNSNet.client[1] clientPort 1025
+par DNSNet.client[1] queryInterval 3s
+attr unit s
+par DNSNet.client[1] domain "\"test.com\""
+par DNSNet.authServer[0] typename "\"dnsproject.AuthoritativeServer\""
+par DNSNet.authServer[0] domainName "\"example.com\""
+par DNSNet.authServer[0] answerIP "\"93.184.216.34\""
+par DNSNet.authServer[0] signatureValue 12345
+par DNSNet.authServer[1] typename "\"dnsproject.AuthoritativeServer\""
+par DNSNet.authServer[1] domainName "\"test.com\""
+par DNSNet.authServer[1] answerIP "\"203.0.113.10\""
+par DNSNet.authServer[1] signatureValue 12345
+par DNSNet.attacker typename "\"dnsproject.Attacker\""
+par DNSNet.attacker numForgeriesPerQuery 10
+par DNSNet.attacker forgeryDelay 0
+par DNSNet.attacker maxAttempts 10
+par DNSNet typename "\"dnsproject.simulations.DNSNet\""
+
